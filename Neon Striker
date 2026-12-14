@@ -1,13 +1,14 @@
 Privacy Policy — Neon Striker 2099: Soccer
-Last updated: October 14, 2026
+Last updated: December 14, 2026
 This Privacy Policy explains how Vainsteel Studios ("we", "us", "our") handles information in connection with the mobile game Neon Striker 2099: Soccer (the "Game"). By downloading or playing the Game, you agree to the practices described in this policy.
 Summary
 We do not require you to create an account or provide personal details such as your name or email to play.
-Your game progress is stored locally on your device.
+Your game progress is stored locally on your device. On iPhone, it can also be synced to your own iCloud account.
 We show ads through Google AdMob, which may collect device and usage information to serve and measure ads.
 Information We Collect
 Information you provide. The Game does not ask you to register or submit personal information.
 Information stored on your device. Your career progress, settings, and preferences are saved locally on your device so you can continue playing. We do not have access to this local data.
+iCloud and Game Center (iOS). On iPhone, if you are signed in to iCloud, your game progress is also saved to your own iCloud account using Apple's iCloud key-value storage, so you can continue on another device or after reinstalling. You can turn this off in the Game under Settings > iCLOUD SAVE. If you use Game Center, your achievements and scores are sent to Apple's Game Center under your Game Center profile. We do not receive or have access to your iCloud or Game Center data; Apple processes it under its own privacy policy (https://www.apple.com/legal/privacy/).
 Information collected automatically by third parties. To keep the Game free, we use third-party services (see "Advertising" below) that may automatically collect certain information, such as a device or advertising identifier, IP address, general device information (model, operating system, language), and interactions with ads. This information is collected by those third parties in accordance with their own privacy policies.
 Advertising
 We use Google AdMob to display advertisements. AdMob may use device identifiers and usage data to serve personalized or non-personalized ads and to measure ad performance. You can learn how Google uses data at https://policies.google.com/technologies/partner-sites and review Google's Privacy Policy at https://policies.google.com/privacy.
@@ -19,12 +20,13 @@ The Game is not directed to children under the age of 13 (or the minimum age req
 Data Retention
 Local game data remains on your device until you delete it or uninstall the Game. Data collected by third-party services is retained according to their own policies.
 Your Choices
-Advertising ID: You can reset your advertising identifier or opt out of ad personalization in your device settings (Android: Settings › Privacy › Ads).
+Advertising ID: You can reset your advertising identifier or opt out of ad personalization in your device settings (Android: Settings › Privacy › Ads; iOS: Settings › Privacy & Security › Tracking).
 Consent (EEA / UK / Switzerland): You can withdraw or change your ad consent as described above.
 Local data: You can remove all locally stored game data by clearing the app's storage or uninstalling the Game.
 Third-Party Services
 The Game relies on the following third-party services, each governed by its own privacy policy:
 Google AdMob / Google Play Services — https://policies.google.com/privacy
+Apple iCloud and Game Center (iOS only) — https://www.apple.com/legal/privacy/
 Data Security
 We take reasonable measures to protect information handled by the Game. However, no method of transmission or electronic storage is completely secure, and we cannot guarantee absolute security.
 International Users
