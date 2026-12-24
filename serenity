@@ -1,63 +1,204 @@
-Serenity Apartments is a single-player, offline cozy game. We built it to be a calm little space — and we treat your privacy the same way. We do not require an account, and your game progress stays on your own device.
-1
-Who we are
-Serenity Apartments (“Huzur Apartmanı”, the “Game”) is developed and published by Vainsteel Studios (“we”, “us”, “our”). This Privacy Policy explains what information is handled when you play the Game on Android, and your choices about it.
+SERENITY APARTMENTS (Huzur Apartmanı) — PRIVACY POLICY
+Vainsteel Studios · vainsteelstudios@gmail.com
+English below · Türkçe metin aşağıda
 
-If you have any questions, contact us at vainsteelstudios@gmail.com.
+Last updated: 18.11.2026
 
-2
-The short version
-We do not ask you to create an account or sign in.
-Your saved game (neighbors, decor, progress) is stored only on your device.
-We do not run our own servers that collect your personal data.
-Third-party services we use — Google AdMob (optional rewarded ads) and Google Play Billing (in-app purchases) — may process limited data as described below.
-3
-Information handled in the Game
+Serenity Apartments is a single-player cozy game for Android and iPhone/iPad. There is no account and no sign-in, and your progress stays on your own device. You can play offline; an internet connection is used only by the advertising and app-store services described below.
+
+1. Who we are
+
+Serenity Apartments (“Huzur Apartmanı”, the “Game”) is developed and published by Vainsteel Studios, Ankara, Türkiye (“we”, “us”). This policy explains what information is handled when you play the Game on Android (Google Play) or iOS / iPadOS (App Store), and the choices you have. Questions: vainsteelstudios@gmail.com.
+
+2. The short version
+
+• We do not ask you to create an account or sign in.
+• Your saved game is stored on your device — and on iPhone/iPad also in your own iCloud, so the same building appears on all your devices. We have no servers that collect it.
+• On iPhone/iPad, Game Center (achievements and leaderboards) and notifications are optional and handled by Apple and your device.
+• We use no analytics or tracking tools of our own.
+• Ads are provided by Google AdMob: a small banner, an occasional full-screen ad between days, and optional rewarded videos you choose to watch.
+• Purchases are handled by Google Play Billing (Android) or Apple In-App Purchase (iOS). We never see your payment details.
+• On iPhone/iPad we ask your permission before ads may use your advertising identifier. In the EEA, UK and Switzerland a consent message lets you choose how ads use your data.
+• Buying Ad-Free Serenity or the Supporter Pack removes banner and full-screen ads.
+
+3. Information handled in the Game
+
 Data stored on your device
-Your progress — the neighbors you place, decorations, unlocked stories, settings, and gold — is saved locally on your device (using local storage / Capacitor Preferences). We cannot read this data; it never leaves your device unless your device's own backup settings (e.g. Google Android Backup) copy it. You can erase it any time by clearing the app's data or uninstalling the Game.
+
+Your progress — tenants, decorations, stories, gold, settings and language — is saved in the app's local storage on your device. We cannot read it and it is never sent to us. Your device's own backup (for example Google backup or iCloud) may include it. Uninstalling the Game or clearing its data erases it.
+
+iCloud sync (iPhone and iPad)
+
+If you are signed in to iCloud, the iOS version also keeps a copy of your save in your private iCloud storage (iCloud key-value storage) so your building syncs between your iPhone and iPad. This copy is stored in your Apple Account by Apple; we cannot access it. If two different saves meet, the Game asks you which one to keep. You can turn this off in iOS Settings → [your name] → iCloud for Serenity Apartments.
+
+Game Center (iPhone and iPad)
+
+If you are signed in to Game Center, the Game reports your achievements and two scores — days managed and your gold record — to Apple Game Center so they appear in your profile and on leaderboards. Your Game Center nickname may be visible to other players according to your Game Center settings. Apple processes this under its own privacy policy; we do not receive your Apple Account details.
+
+Notifications (iPhone and iPad)
+
+Only if you allow them. Reminders (for example "the cash box is full") are created and scheduled on your device as local notifications. No push server is involved and nothing is sent to us. You can turn them off in the Game's Settings → This device → Notifications or in iOS Settings.
+
+Sharing a picture
+
+"Share my building" creates an image of your game screen on your device and opens the system share sheet. Nothing leaves your device unless you choose where to send it.
 
 Advertising (Google AdMob)
-The Game offers optional, reward-only ads (you choose to watch one to earn a bonus). Ads are served by Google AdMob. To show ads, AdMob may collect and process information such as your advertising identifier (Advertising ID), device information, general (coarse) location derived from IP address, and ad-interaction data. AdMob uses this to serve and measure ads and to limit repetitive ads.
 
-You can reset or delete your Advertising ID, or opt out of ad personalization, in your Android settings under Settings → Privacy → Ads. Learn more in Google's Privacy Policy and how Google uses information from apps that use its services.
+To show and measure ads, Google AdMob may collect and process:
+• Advertising identifier — Android Advertising ID, or Apple's IDFA only if you allow tracking on iOS;
+• IP address, used to estimate a general (coarse) location;
+• Device information such as model, operating system and language;
+• Ad interaction data such as ads viewed or tapped, and diagnostic data about the ad SDK (crashes, performance).
 
-In-app purchases (Google Play Billing)
-The Game offers optional in-app purchases (for example, gold packs and a supporter pack). Purchases are processed by Google Play Billing. We do not receive or store your payment card details — Google handles the transaction. We only receive confirmation of whether a purchase succeeded so we can unlock the item.
+Google uses this to deliver ads, limit repeats, measure results, prevent fraud and — where you allow it — personalize ads. See Google's Privacy Policy and how Google uses information from apps that use its services.
 
-4
-How information is used
-To save and restore your game progress on your device.
-To show optional rewarded ads and keep them relevant and non-repetitive (via AdMob).
-To process and deliver in-app purchases (via Google Play Billing).
-We do not sell your personal information.
+Your ad choices
 
-5
-Sharing
-We do not share personal data with third parties except through the service providers that make the Game work — Google AdMob and Google Play Billing — each acting under Google's own privacy terms. We may also disclose information if required by law, or to protect the rights, safety, or property of our users or ourselves.
+• iOS: the App Tracking Transparency prompt asks whether ads may use your IDFA. If you decline, it is not shared. You can change this any time in Settings → Privacy & Security → Tracking.
+• Android: you can reset or delete your Advertising ID, or opt out of personalized ads, in Settings → Privacy → Ads (on some devices Settings → Google → Ads).
+• EEA / UK / Switzerland: a consent message from Google appears where required. You can review your choices later from the Game's Settings → Ad Privacy Choices when that option is shown.
 
-6
-Children's privacy
-The Game is intended for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with information, please contact us and we will address it.
+In-app purchases
 
-Developer note (remove before publishing): if you choose to target families/children in Play Console, you must configure AdMob for child-directed treatment and review Google Play's Families policy — adjust this section accordingly.
+Optional purchases (gold packs, Ad-Free Serenity, Serenity Pass, Master Decorator Pack, Supporter Pack) are processed by Google Play Billing on Android and Apple In-App Purchase on iOS. We do not receive your name, card or billing details — only a confirmation that the purchase succeeded so the item can be unlocked on your device. Permanent items can be restored with Settings → Restore Purchases. See Apple's Privacy Policy and Google's Privacy Policy.
 
-7
-Your rights & choices
-Depending on where you live (e.g. under the GDPR in the EU/UK, or the CCPA in California), you may have the right to:
+Permissions
 
-Reset or delete your Advertising ID and opt out of personalized ads in your device settings.
-Clear all local game data by clearing the app's storage or uninstalling the Game.
-Request information about, or deletion of, any data a third-party provider (Google) holds — via that provider.
-Because we do not maintain accounts or our own user database, most data control happens directly on your device or through Google.
+The Game uses internet access (ads and the store), the Android advertising-ID permission used by AdMob, the billing service, and on iOS the tracking permission described above and the optional notification permission. It does not access your contacts, photos, camera, microphone or precise location.
 
-8
-Data retention & security
-Local game data remains on your device until you clear it. Data processed by Google (AdMob, Play Billing) is retained according to Google's policies. We take reasonable measures to keep the Game safe, but no method of electronic storage is 100% secure.
+4. How information is used
 
-9
-Changes to this policy
-We may update this Privacy Policy from time to time. When we do, we'll change the “Last updated” date above. Significant changes may also be noted in the Game or its store listing.
+• To save and restore your game on your device, and on iOS to sync it through your iCloud.
+• On iOS, to report achievements and scores to Game Center and to schedule the reminders you allowed.
+• To show banner, full-screen and optional rewarded ads, and to measure them (through Google AdMob).
+• To process, deliver and restore in-app purchases (through Google Play or Apple).
+• We do not sell personal information. Google may use advertising data as described in its own policies.
 
-10
-Contact
-Questions about this policy? Reach us at vainsteelstudios@gmail.com.
+5. Sharing
+
+We do not share personal data except through the service providers that make the Game work — Google (AdMob, Play Billing) and Apple (App Store, In-App Purchase) — each under its own privacy terms. These providers may process data in countries other than yours. We may also disclose information if required by law.
+
+6. Children's privacy
+
+The Game is intended for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided information, contact us and we will help.
+
+7. Your rights
+
+Depending on where you live — for example under the GDPR (EU), UK GDPR, Türkiye's KVKK (Law No. 6698) or the CCPA/CPRA (California) — you may have rights to access, correct or delete personal data, to object to or restrict processing, and to opt out of personalized advertising. Because we keep no accounts or user database, most of these choices are made on your device (ad settings, tracking permission, clearing data) or directly with Google or Apple. We are happy to help: write to us.
+
+8. Data retention & security
+
+Game data stays on your device (and in your iCloud, if used) until you delete it. Data processed by Google or Apple is kept according to their policies. We take reasonable steps to keep the Game safe, but no method of storage or transmission is 100% secure.
+
+9. Changes to this policy
+
+We may update this policy. When we do, we change the “Last updated” date above; significant changes may also be noted in the Game or its store page.
+
+10. Contact
+
+Vainsteel Studios · Ankara, Türkiye · vainsteelstudios@gmail.com
+
+
+==============================
+TÜRKÇE — GİZLİLİK POLİTİKASI
+==============================
+
+Son güncelleme: 18.11.2026
+
+Huzur Apartmanı, Android ve iPhone/iPad için tek oyunculu, sıcak bir oyundur. Hesap ya da giriş yoktur; ilerlemen kendi cihazında kalır. Oyun çevrimdışı oynanabilir; internet bağlantısını yalnızca aşağıda anlatılan reklam ve uygulama mağazası hizmetleri kullanır.
+
+1. Biz kimiz
+
+Huzur Apartmanı (“Serenity Apartments”, “Oyun”) Vainsteel Studios (Ankara, Türkiye; “biz”) tarafından geliştirilip yayınlanır. Bu politika, Oyun'u Android (Google Play) ya da iOS / iPadOS (App Store) üzerinde oynarken hangi bilgilerin işlendiğini ve seçeneklerini açıklar. Sorular için: vainsteelstudios@gmail.com.
+
+2. Kısa özet
+
+• Hesap açmanı ya da giriş yapmanı istemeyiz.
+• Kayıtlı oyunun cihazında — iPhone/iPad'de ayrıca kendi iCloud'unda — saklanır; böylece aynı bina tüm cihazlarında görünür. Bunu toplayan sunucumuz yoktur.
+• iPhone/iPad'de Game Center (başarımlar ve sıralamalar) ve bildirimler isteğe bağlıdır; Apple ve cihazın tarafından yürütülür.
+• Kendimize ait analiz ya da takip aracı kullanmayız.
+• Reklamları Google AdMob sağlar: küçük bir banner, günler arasında ara sıra tam ekran reklam ve izlemeyi senin seçtiğin isteğe bağlı ödüllü videolar.
+• Satın alımları Android'de Google Play Billing, iOS'ta Apple Uygulama İçi Satın Alma yürütür. Ödeme bilgilerini hiçbir zaman görmeyiz.
+• iPhone/iPad'de reklamlar reklam kimliğini kullanmadan önce iznini isteriz. AEA, Birleşik Krallık ve İsviçre'de bir izin mesajı, reklamların verini nasıl kullanacağını seçmeni sağlar.
+• Reklamsız Huzur ya da Destekçi Paketi banner ve tam ekran reklamları kaldırır.
+
+3. Oyunda işlenen bilgiler
+
+Cihazında saklanan veriler
+
+İlerlemen — kiracılar, dekorlar, hikâyeler, altın, ayarlar ve dil — uygulamanın cihazındaki yerel depolamasında tutulur. Bunu okuyamayız ve bize hiç gönderilmez. Cihazının kendi yedeklemesi (ör. Google yedekleme ya da iCloud) bunu içerebilir. Oyunu kaldırmak ya da verilerini temizlemek kaydı siler.
+
+iCloud eşitleme (iPhone ve iPad)
+
+iCloud'a giriş yaptıysan iOS sürümü kaydının bir kopyasını kendi özel iCloud alanında (iCloud anahtar-değer deposu) tutar; böylece binan iPhone ile iPad arasında eşitlenir. Bu kopyayı Apple, Apple Hesabın içinde saklar; biz erişemeyiz. İki farklı kayıt karşılaşırsa Oyun hangisini tutmak istediğini sana sorar. Kapatmak için: iOS Ayarlar → [adın] → iCloud → Serenity Apartments.
+
+Game Center (iPhone ve iPad)
+
+Game Center'a giriş yaptıysan Oyun başarımlarını ve iki skoru — yönetilen gün sayısı ve altın rekoru — profilinde ve sıralamalarda görünsün diye Apple Game Center'a gönderir. Game Center takma adın, Game Center ayarlarına göre diğer oyunculara görünebilir. Apple bunu kendi gizlilik politikasına göre işler; Apple Hesabı bilgilerini almayız.
+
+Bildirimler (iPhone ve iPad)
+
+Yalnız izin verirsen. Hatırlatmalar (ör. "kasa doldu") cihazında yerel bildirim olarak oluşturulur ve zamanlanır. Bildirim sunucusu yoktur, bize hiçbir şey gönderilmez. Oyunun Ayarlar → Bu cihaz → Bildirimler bölümünden ya da iOS Ayarlar'dan kapatabilirsin.
+
+Görsel paylaşma
+
+"Binamı paylaş", oyun ekranının görüntüsünü cihazında oluşturur ve sistemin paylaşım menüsünü açar. Nereye göndereceğini sen seçmedikçe hiçbir şey cihazından çıkmaz.
+
+Reklamlar (Google AdMob)
+
+Reklamları göstermek ve ölçmek için Google AdMob şunları toplayıp işleyebilir:
+• Reklam kimliği — Android Reklam Kimliği ya da iOS'ta yalnızca izin verirsen Apple IDFA;
+• Genel (yaklaşık) konumu tahmin etmek için IP adresi;
+• Model, işletim sistemi ve dil gibi cihaz bilgileri;
+• Görülen ya da dokunulan reklamlar gibi reklam etkileşim verileri ve reklam yazılımına ait tanılama verileri (çökme, performans).
+
+Google bunları reklam sunmak, tekrarı sınırlamak, sonuçları ölçmek, sahteciliği önlemek ve — izin verdiğin yerde — reklamları kişiselleştirmek için kullanır. Ayrıntılar: Google Gizlilik Politikası ve Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı.
+
+Reklam tercihlerin
+
+• iOS: Uygulama İzleme Şeffaflığı penceresi, reklamların IDFA'nı kullanıp kullanamayacağını sorar. Reddedersen paylaşılmaz. İstediğin zaman Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden değiştirebilirsin.
+• Android: Reklam kimliğini Ayarlar → Gizlilik → Reklamlar (bazı cihazlarda Ayarlar → Google → Reklamlar) bölümünden sıfırlayabilir, silebilir ya da kişiselleştirilmiş reklamları kapatabilirsin.
+• AEA / Birleşik Krallık / İsviçre: Gerekli olduğunda Google'ın izin mesajı çıkar. Seçeneği gösterildiğinde tercihlerini sonradan Oyun'un Ayarlar → Reklam Gizlilik Tercihleri bölümünden gözden geçirebilirsin.
+
+Uygulama içi satın alımlar
+
+İsteğe bağlı satın alımlar (altın paketleri, Reklamsız Huzur, Huzur Pası, Usta Dekoratör Paketi, Destekçi Paketi) Android'de Google Play Billing, iOS'ta Apple Uygulama İçi Satın Alma ile işlenir. Adını, kartını ya da fatura bilgilerini almayız — yalnızca ürünün cihazında açılabilmesi için satın alımın başarılı olduğu bilgisini alırız. Kalıcı ürünler Ayarlar → Satın Alımları Geri Yükle ile geri yüklenebilir. Ayrıca bkz. Apple Gizlilik Politikası ve Google Gizlilik Politikası.
+
+İzinler
+
+Oyun internet erişimini (reklam ve mağaza), AdMob'un kullandığı Android reklam kimliği iznini, ödeme hizmetini ve iOS'ta yukarıda anlatılan izleme iznini ve isteğe bağlı bildirim iznini kullanır. Rehberine, fotoğraflarına, kamerana, mikrofonuna ya da hassas konumuna erişmez.
+
+4. Bilgiler nasıl kullanılır
+
+• Oyununu cihazında kaydetmek ve geri yüklemek, iOS'ta iCloud'un üzerinden eşitlemek için.
+• iOS'ta başarımları ve skorları Game Center'a göndermek ve izin verdiğin hatırlatmaları zamanlamak için.
+• Banner, tam ekran ve isteğe bağlı ödüllü reklamları göstermek ve ölçmek için (Google AdMob aracılığıyla).
+• Uygulama içi satın alımları işlemek, teslim etmek ve geri yüklemek için (Google Play ya da Apple aracılığıyla).
+• Kişisel bilgileri satmayız. Google reklam verilerini kendi politikalarında anlatıldığı şekilde kullanabilir.
+
+5. Paylaşım
+
+Kişisel veriyi yalnızca Oyun'un çalışmasını sağlayan hizmet sağlayıcılar — Google (AdMob, Play Billing) ve Apple (App Store, Uygulama İçi Satın Alma) — aracılığıyla, her birinin kendi gizlilik koşulları altında paylaşırız. Bu sağlayıcılar veriyi bulunduğun ülke dışında işleyebilir. Yasa gerektirdiğinde de bilgi açıklayabiliriz.
+
+6. Çocukların gizliliği
+
+Oyun genel kitleye yöneliktir ve 13 yaş altı çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun bilgi verdiğini düşünüyorsan bize yaz, yardımcı olalım.
+
+7. Hakların
+
+Yaşadığın yere göre — örneğin GDPR (AB), Birleşik Krallık GDPR, 6698 sayılı KVKK (Türkiye) ya da CCPA/CPRA (Kaliforniya) kapsamında — kişisel verilerine erişme, düzeltme, silme, işlemeye itiraz etme ya da kısıtlama ve kişiselleştirilmiş reklamlardan çıkma hakların olabilir. Hesap ya da kullanıcı veritabanı tutmadığımız için bu tercihlerin çoğu cihazında (reklam ayarları, izleme izni, verileri temizleme) ya da doğrudan Google veya Apple üzerinden yapılır. Yardım için bize yazabilirsin.
+
+8. Saklama ve güvenlik
+
+Oyun verisi sen silene kadar cihazında (kullanıyorsan iCloud'unda da) kalır. Google ya da Apple tarafından işlenen veriler onların politikalarına göre saklanır. Oyun'u güvende tutmak için makul önlemleri alırız; ancak hiçbir saklama ya da aktarım yöntemi %100 güvenli değildir.
+
+9. Politika değişiklikleri
+
+Bu politikayı güncelleyebiliriz. Güncellediğimizde yukarıdaki “Son güncelleme” tarihini değiştiririz; önemli değişiklikler Oyun'da ya da mağaza sayfasında da duyurulabilir.
+
+10. İletişim
+
+Vainsteel Studios · Ankara, Türkiye · vainsteelstudios@gmail.com
+
+© 2026 Vainsteel Studios
