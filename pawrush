@@ -1,43 +1,93 @@
 Privacy Policy — Paw Rush: Animal Race & Climb
-Last updated: 29 July 2026 · Developer: Vainsteel Studios · Contact: vainsteelstudios@gmail.com
 
-This Privacy Policy explains how the mobile game Paw Rush: Animal Race & Climb ("the App", "we", "us") handles information. We designed the App to be privacy-friendly: we do not ask you to create an account, and we do not collect your name, email, phone number, or precise location.
+Last updated: 25 December 2026 · Developer: Vainsteel Studios (Ankara, Türkiye) · Contact: vainsteelstudios@gmail.com
+
+This Privacy Policy explains how the mobile game Paw Rush: Animal Race & Climb ("the App", "we", "us") handles information on iOS/iPadOS (Apple App Store) and Android (Google Play). The App is designed to be privacy-friendly: there is no account or login, and we do not run our own servers that collect your data.
 
 1. Information We Do Not Collect
-No sign-up, no account, no login.
-No name, email address, phone number, or contacts.
-No precise (GPS) location.
-No photos, microphone, or camera access.
-2. Data Stored On Your Device
-Your game progress — coins, unlocked characters, upgrades, best times, achievements, daily-quest status, settings (sound, music, vibration, language), and your ghost/time-trial records — is stored locally on your device only (in the app's local storage). It is not uploaded to us and is removed if you clear the app data or uninstall the App. You can erase it any time from the in-game Settings → "Reset All Data".
+
+- No sign-up, account, or login.
+- No name, email address, phone number, or contacts.
+- No precise (GPS) location.
+- No access to your photos, camera, or microphone.
+- No chat or user-generated content.
+- We do not use our own analytics or tracking tools.
+
+2. Data Stored on Your Device
+
+Your game progress (coins, unlocked characters, upgrades, best times, ghost/time-trial records, achievements, daily quests, statistics) and settings (sound, music, vibration, language, display quality) are stored locally on your device (and, if you use cloud sync, in your own iCloud or Google account — see section 6). This data is not sent to us. It is deleted when you uninstall the App, and you can erase it at any time in Settings → Reset All Data.
 
 3. Advertising (Google AdMob)
-The App shows advertisements through Google AdMob (banner, interstitial, and optional rewarded ads). To serve and measure ads, Google and its partners may collect and process certain information, which can include: a device advertising identifier, IP address, general (coarse) location derived from IP, device type and settings, and ad-interaction data. This information is used for ad delivery, frequency capping, measurement, and (where permitted) personalization.
 
-Where required (e.g., EEA/UK), the App presents a consent request (Google User Messaging Platform) before personalized ads are used.
-You can reset or limit your advertising identifier in your device settings (Settings → Google → Ads).
-Google's handling of this data is described in Google Privacy & Terms and the AdMob documentation.
-Rewarded ads are always optional — you choose to watch them for in-game bonuses.
+The App shows ads through Google AdMob: banner ads (menu and results screens only), occasional interstitial ads, and optional rewarded ads that you choose to watch for in-game bonuses. To serve and measure ads, Google and its partners may collect and process:
 
-4. Purchases (Google Play Billing)
-The App offers an optional one-time in-app purchase (the "Supporter Pack") which removes ads and unlocks extra content. Purchases are processed by Google Play. We do not receive or store your payment card details; Google handles the transaction. See the Google Play privacy information.
+- device identifiers: on iOS the Identifier for Advertisers (IDFA) only if you allow tracking, otherwise a non-tracking identifier; on Android the Advertising ID;
+- IP address and the approximate (coarse) location derived from it;
+- device type, operating system, and settings;
+- ad interactions, plus crash and performance data from the ad SDK.
 
-5. Children
-The App is family-friendly and may appeal to children. We do not knowingly collect personal information from children. Advertising is configured to request non-personalized/child-appropriate treatment where applicable, consistent with Google Play's Families policy and applicable law (e.g., COPPA/GDPR-K). If you believe a child has provided personal information, contact us and we will address it.
+This information is used for ad delivery, frequency capping, fraud prevention, measurement and, where you have allowed it, personalized ads.
 
-6. Data Sharing
-We do not sell your personal information. Information described above is processed by our service providers (Google AdMob, Google Play) solely to operate ads and purchases as described.
+- iOS — App Tracking Transparency: if the App asks to track you, you may choose "Ask App Not to Track". You will still see ads, but they will not be personalized using your IDFA. You can change this any time in Settings → Privacy & Security → Tracking.
+- EEA, UK and Switzerland: before ads are personalized, a consent form from Google's User Messaging Platform is shown. You can accept, reject, or manage your choices.
+- Android: you can reset or delete your Advertising ID in Settings → Google → Ads (or Settings → Privacy → Ads).
 
-7. Security & Retention
-Game data stays on your device and is retained until you clear app data or uninstall. Advertising and purchase data are retained by the respective providers per their policies.
+Google's data practices are described in How Google uses information from sites or apps that use its services and the Google Privacy Policy.
 
-8. Your Choices
-Reset all local game data in-app: Settings → "Reset All Data".
-Reset/limit your advertising ID in device settings.
-Buy the Supporter Pack to remove ads.
-Manage consent (where shown) via the in-app consent prompt.
-9. Changes
-We may update this policy as the App evolves. Material changes will be reflected here with a new "Last updated" date.
+4. In-App Purchases
 
-10. Contact
-Questions about this policy: vainsteelstudios@gmail.com (Vainsteel Studios).
+The App offers optional purchases: the Supporter Pack (a one-time purchase that removes ads and unlocks all characters), the All Characters Pack (a one-time purchase that unlocks all characters) and Coin Packs (consumable packs of in-game coins). In-game coins have no cash value and can only be used inside the App. Payments are processed entirely by Apple (App Store) on iOS/iPadOS or Google Play on Android. We never receive your payment card details, name, or billing address. The App only receives a confirmation from Apple or Google that a purchase is valid (including a transaction identifier, used on your device to make sure the same purchase is never credited twice), so it can unlock content, add coins, and restore your one-time purchases later. See Apple's Privacy Policy and Google's Privacy Policy. Refunds are handled by Apple or Google under their own policies.
+
+5. Online Duel (Peer-to-Peer)
+
+The optional Online mode connects two players directly to each other (peer-to-peer, using WebRTC). It works between iPhone, iPad and Android devices. To connect, the two players exchange a connection code themselves (for example by copy-paste in a messaging app of their choice). This code contains technical network information, including IP addresses, needed to establish the connection.
+
+- During a race, only game data is exchanged: chosen animal, position, power-up state and finish time. There is no chat, and no personal information is sent.
+- To find a network route, the App contacts public STUN servers operated by Google, which see your device's public IP address only for that purpose.
+- The other player's device can see your IP address, as with any direct connection. Only race with people you know.
+- On iOS, the system may ask for Local Network permission so that players on the same Wi-Fi can connect. You can change this in Settings → Privacy & Security → Local Network.
+- We do not operate a game server and do not store any online-match data.
+
+6. Game Center, Google Play Games, Notifications and Other Platform Features
+
+- Game Center (iOS): if you are signed in to Game Center, your achievement progress and race times/wins are sent to Apple's Game Center service so they can appear on leaderboards with your Game Center nickname. This is handled by Apple under Apple's Privacy Policy; we do not receive your Apple ID or contact details. You can sign out of Game Center in iOS Settings at any time.
+- Game Center multiplayer (iOS): when you race a friend through Game Center, matchmaking and the race data (position, power-ups, finish time) are relayed by Apple's Game Center service between the two players. Your opponent sees your Game Center nickname. There is no chat.
+- iCloud progress sync (iOS): if you are signed in to iCloud, a copy of your game progress (coins, unlocked items, statistics, best times) is stored in your own private iCloud account so it can sync between your iPhone and iPad. It is handled by Apple; we cannot access it. You can turn it off in iOS Settings → [your name] → iCloud.
+- Google Play Games Services (Android): if you use Play Games on Android, your achievement progress and race times/wins are sent to Google so they can appear on leaderboards with your Play Games profile name. If you use Saved Games, a copy of your game progress (coins, unlocked items, statistics, best times) is stored in your own Google account so it can move to a new phone. This is handled by Google under the Google Privacy Policy; we do not receive your email or contact details. You can manage or delete Play Games data in the Google Play Games app or Google account settings.
+- In-app rating prompt: after a few wins the App may show the store's own rating dialog (Google Play In-App Review or Apple's rating prompt). Your rating goes to the store, not to us.
+- Daily Race reminder: optional, off by default. It is a local notification scheduled on your device — no data is sent anywhere. Turn it off in the game's Settings or in iOS Settings → Notifications.
+- Sharing: when you tap Share, a screenshot of your result and a short text are passed to your device's share sheet. Nothing is shared unless you choose a destination.
+- Game controllers and haptics: controller input and vibration are processed on your device only.
+- Progress backup: on iOS a copy of your game progress is kept in the app's private storage on your device (and in your own device backup, if you use iCloud/computer backups). It is not sent to us.
+
+7. Children
+
+The App is family-friendly but is not directed primarily at children. We do not knowingly collect personal information from children. Where required by law (for example COPPA, GDPR), ads are requested with child-appropriate settings and are not personalized for users identified as children. If you believe a child has provided personal information, please contact us and we will address it promptly.
+
+8. Sharing and Selling
+
+We do not sell your personal information and do not share it for any purpose other than those described above. Data is processed only by the service providers needed to run the App (Google AdMob, Apple App Store, Google Play).
+
+9. Data Retention and Security
+
+Game data stays on your device until you reset it or uninstall the App. Advertising and purchase data are retained by Google and Apple according to their own policies. Communications with ad and store services use encrypted connections (HTTPS); online-duel connections are encrypted by WebRTC (DTLS).
+
+10. Your Rights and Choices
+
+- Delete all game data: In-app: Settings → Reset All Data, or uninstall the App
+- Stop ad tracking (iOS): Settings → Privacy & Security → Tracking
+- Reset/delete Advertising ID (Android): Settings → Google → Ads
+- Change ad consent (EEA/UK/CH): Through the consent form shown in the App
+- Remove ads: Purchase the Supporter Pack
+- Prevent unwanted purchases: iOS: Screen Time → Content & Privacy Restrictions; Android: Google Play → Settings → Require authentication for purchases
+- Questions, access or deletion requests: Email vainsteelstudios@gmail.com
+
+Depending on where you live (for example under the GDPR, UK GDPR, CCPA/CPRA or Türkiye's KVKK), you may have rights to access, correct, delete or restrict the processing of your personal data. Because we do not hold personal data on our own systems, most requests are best directed to Google or Apple. We will help you with any request.
+
+11. Changes to This Policy
+
+We may update this policy as the App changes. The "Last updated" date above shows when it was last revised. Material changes will also be noted in the App's release notes.
+
+12. Contact
+
+Vainsteel Studios — vainsteelstudios@gmail.com
